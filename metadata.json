@@ -1,0 +1,6 @@
+{
+  "name": "Faizan Karyana",
+  "description": "Faizan Karyana Store in Aludewali - daily grocery essentials, fresh items, easy order & delivery in PKR with WhatsApp order support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
